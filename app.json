@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "MySociety",
+    "slug": "mysociety",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "mysociety",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0F1B2D"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mysociety.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0F1B2D",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "package": "com.mysociety.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow MySociety to access your photos to upload receipts."
+        }
+      ],
+      "@react-native-community/datetimepicker"
+    ]
+  }
+}
